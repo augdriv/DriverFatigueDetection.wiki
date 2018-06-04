@@ -20,3 +20,8 @@ Dlib를 이용한
 ## 예제 코드
 
 ## References
+* Dlib, http://dlib.net/
+* Dlib-android, https://github.com/tzutalin/dlib-android
+* Tereza Soukupova and Jan ´ Cech “Real-Time Eye Blink Detection using Facial Landmarks” Center for Machine Perception, Department of Cybernetics. 21st Computer Vision Winter Workshop. 
+* https://www.pyimagesearch.com/2017/04/03/facial-landmarks-dlib-opencv-python/
+
