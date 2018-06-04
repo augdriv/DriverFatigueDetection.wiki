@@ -41,10 +41,6 @@ Dlib의 facial landmark detector를 이용하면 그림과 같이 영상으로�
 
 ***
 
-## API 환경
-
-***
-
 ## 예제 코드
 
 ~~~java
