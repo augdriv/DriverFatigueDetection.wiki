@@ -3,7 +3,7 @@
 1. Dlib
 카메라의 영상으로부터 얼굴을 인식하기 위해 머신러닝 알고리즘을 이용하였고, 이를 위해 Dlib c++ library toolkit을 사용하였다. Dlib는 로봇, 임베디드 기기, 휴대폰 등 범용적으로 이용할 수 있고, face landmark detector 기능을 제공한다. Face land mark detector는 SVM 알고리즘과 shape_predictor_68_face_landmarks 데이터셋을 트레이닝 셋으로 이용하여 얼굴의 각 주요 포인트를 높은 확률로 인식한다.
 2. Android 개발 환경
-본 연구는 스마트폰의 전면카메라 영상으로부터 운전자의 얼굴 영상을 입력 받는다. 따라서 스마트폰 개발 환경 중 가장 대표적인 안드로이드 환경에서 연구가 진행되었다. 안드로이드는 JAVA 언어를 이용하기 때문에 인터프레팅(interpreting)과정을 거치면서 다른 native 언어에 비해 성능이 저하될 수 있다. 따라서 C++로 개발된 dlib library toolkit으로부터 Jni와 Android NDK를 이용한 포팅 과정을 거친 dlib-android를 이용하였다. 
+스마트폰의 전면카메라 영상으로부터 운전자의 얼굴 영상을 입력 받는다. 따라서 스마트폰 개발 환경 중 가장 대표적인 안드로이드 환경에서 연구가 진행되었다. 안드로이드는 JAVA 언어를 이용하기 때문에 인터프레팅(interpreting)과정을 거치면서 다른 native 언어에 비해 성능이 저하될 수 있다. 따라서 C++로 개발된 dlib library toolkit으로부터 Jni와 Android NDK를 이용한 포팅 과정을 거친 dlib-android를 이용하였다. 
 3. 구현
 Dlib의 facial landmark detector를 이용하면 그림과 같이 영상으로부터 각 얼굴의 68 부분의 랜드마크 배열을 얻을 수 있다. 배열의 37부터 48까지의 인덱스로부터 왼 눈과 오른 눈의 좌표를 얻을 수 있다. 인식된 얼굴의 눈으로부터 사용자가 눈을 감았는지에 대해서는 눈의 좌우 너비와 상하 높이로 부터 계산된 EAR(eyes aspect ratio) 공식을 이용하여 운전자가 눈을 감았는지 떴는지를 인식했다. 양 눈 각각 6 개의 랜드마크의 좌표를 받아 아래 식과 같이 계산하고 EAR 값이 0.2 미만이 되면 눈을 감은 것으로 인식한다.
 
@@ -22,6 +22,8 @@ Dlib의 facial landmark detector를 이용하면 그림과 같이 영상으로�
 ![졸음 인식 앱 구동사진 1](https://github.com/augdriv/DriverFatigueDetection/blob/master/doc/play_3.png)
 ![졸음 인식 앱 구동사진 2](https://github.com/augdriv/DriverFatigueDetection/blob/master/doc/play_4.png)
 
+***
+
 ## Installation 환경
 ### Grab the source
 `$git clone https://github.com/augdriv/DriverFatigueDetection.git`
@@ -30,9 +32,15 @@ Dlib의 facial landmark detector를 이용하면 그림과 같이 영상으로�
 2. Select cloned repository URL
 3. (Optional) [File] - [Project Structure] - [Project SDK] Select JAVA version(1.8)
 
+***
+
 ## API 환경
 
+***
+
 ## 예제 코드
+
+***
 
 ## References
 * Dlib, http://dlib.net/
@@ -40,3 +48,4 @@ Dlib의 facial landmark detector를 이용하면 그림과 같이 영상으로�
 * Tereza Soukupova and Jan ´ Cech “Real-Time Eye Blink Detection using Facial Landmarks” Center for Machine Perception, Department of Cybernetics. 21st Computer Vision Winter Workshop. 
 * https://www.pyimagesearch.com/2017/04/03/facial-landmarks-dlib-opencv-python/
 
+***
