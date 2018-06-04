@@ -1,4 +1,3 @@
-# Functions of each java files
 ## CameraConnectionFragment.java
 - Sets up member variables related to camera and camera view size.
 ## OnGetImageListener.java
