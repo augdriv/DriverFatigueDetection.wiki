@@ -46,7 +46,7 @@ Dlib의 facial landmark detector를 이용하면 그림과 같이 영상으로�
 ***
 
 ## 예제 코드
-`private boolean checkSleep_method(ArrayList<Point> face) {
+    private boolean checkSleep_method(ArrayList<Point> face) {
         ArrayList<Point> leftEye = new ArrayList<Point>();  // 왼쪽 눈 포인트들의 좌표
         ArrayList<Point> rightEye = new ArrayList<Point>(); // 오른쪽 눈 포인트들의 좌표
 
@@ -83,8 +83,7 @@ Dlib의 facial landmark detector를 이용하면 그림과 같이 영상으로�
 
         double ear = (Math.sqrt(a) + Math.sqrt(b)) / (2.0 + Math.sqrt(c));
         return ear;
-    }`
-
+    }
 
 ***
 
