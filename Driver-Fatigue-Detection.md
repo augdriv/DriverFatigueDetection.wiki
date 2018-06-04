@@ -16,6 +16,10 @@ Dlib의 facial landmark detector를 이용하면 그림과 같이 영상으로�
 * _𝐸𝐴𝑅=  (‖𝑝2 −𝑝6‖+‖𝑝3 −𝑝5‖)/2‖𝑝1 −𝑝4‖_ 
 
 위 내용을 통해 안드로이드 스마트폰의 전면 카메라로부터 영상을 입력 받아 운전자가 눈을 감았는지 떴는지를 판단하고 눈을 감은지 일정 시간이 지나면 운전자가 졸고 있다고 판단하여 스마트폰으로 경고음을 울린다.
+
+![졸음 인식 앱 구동사진 1](https://github.com/augdriv/DriverFatigueDetection/blob/master/doc/play_3.png)
+![졸음 인식 앱 구동사진 2](https://github.com/augdriv/DriverFatigueDetection/blob/master/doc/play_4.png)
+
 ***
 ## Background
 
@@ -43,8 +47,7 @@ Dlib의 facial landmark detector를 이용하면 그림과 같이 영상으로�
 
 ## 예제 코드
 
-![졸음 인식 앱 구동사진 1](https://github.com/augdriv/DriverFatigueDetection/blob/master/doc/play_3.png)
-![졸음 인식 앱 구동사진 2](https://github.com/augdriv/DriverFatigueDetection/blob/master/doc/play_4.png)
+
 
 ***
 
